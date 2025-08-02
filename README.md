@@ -1,7 +1,7 @@
 # 📢 department-bulletin-system
 A web-based bulletin system designed to streamline announcements and updates within a university department. It aims to give students and teachers a simple and fast way to see important information like events, deadlines, news, and reminders.
 
-# 🛠️ Status <br>
+## 🛠️ Status <br>
 In Development – This project is still in progress. Some features may not be fully implemented or functional.
 
 📌 Features (In Progress) <br>
@@ -16,5 +16,5 @@ In Development – This project is still in progress. Some features may not be f
 🔲 Like/react feature for posts <br>
 🔲 Pin important announcements to the top <br>
 
-# 🧑‍💻 Languages & Technologies Used <br>
+## 🧑‍💻 Languages & Technologies Used <br>
 HTML, CSS, JavaScript, PHP, MySQL, Bootstrap 
