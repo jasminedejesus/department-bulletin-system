@@ -1,0 +1,2 @@
+ALTER TABLE bulletins_tbl
+ADD COLUMN is_pinned BOOLEAN DEFAULT FALSE; 

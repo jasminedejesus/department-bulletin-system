@@ -1,0 +1,189 @@
+Query executed: SELECT b.*, 
+              COALESCE(u.full_name, 'Unknown User') as poster_name,
+              u.role as poster_role, 
+              d.department_name,
+              u.user_id as poster_user_id
+              FROM bulletins_tbl b 
+              LEFT JOIN users_tbl u ON b.user_id = u.user_id 
+              LEFT JOIN departments_tbl d ON b.department_id = d.department_id ORDER BY b.date_posted DESC
+
+Raw row data:
+Array
+(
+    [bulletin_id] => 8
+    [user_id] => 2
+    [department_id] => 4
+    [title] => Pagod na Me
+    [date_posted] => 2025-05-23 23:20:15
+    [date_updated] => 0000-00-00 00:00:00
+    [expiration_date] => 2026-03-23
+    [status] => active
+    [description] => Tama n Pls
+    [tag] => PSYCH
+    [image_path] => uploads/6830922fe882c.jpg
+    [poster_name] => cuteAdmin
+    [poster_role] => admin
+    [department_name] => DAS
+    [poster_user_id] => 2
+)
+
+Raw row data:
+Array
+(
+    [bulletin_id] => 4
+    [user_id] => 1
+    [department_id] => 3
+    [title] => Yayaman Tayo
+    [date_posted] => 0000-00-00 00:00:00
+    [date_updated] => 0000-00-00 00:00:00
+    [expiration_date] => 2025-05-24
+    [status] => active
+    [description] => AAAA
+    [tag] => CS,IT
+    [image_path] => uploads/6830712376440.jpg
+    [poster_name] => Jean Naval
+    [poster_role] => professor
+    [department_name] => DIT
+    [poster_user_id] => 1
+)
+
+Raw row data:
+Array
+(
+    [bulletin_id] => 5
+    [user_id] => 2
+    [department_id] => 3
+    [title] => Yayaman Tayo
+    [date_posted] => 0000-00-00 00:00:00
+    [date_updated] => 0000-00-00 00:00:00
+    [expiration_date] => 2025-05-24
+    [status] => active
+    [description] => 123
+    [tag] => CS,IT
+    [image_path] => uploads/68307d9b808ac.jpg
+    [poster_name] => cuteAdmin
+    [poster_role] => admin
+    [department_name] => DIT
+    [poster_user_id] => 2
+)
+
+Raw row data:
+Array
+(
+    [bulletin_id] => 6
+    [user_id] => 2
+    [department_id] => 2
+    [title] => Yayaman Tayo
+    [date_posted] => 0000-00-00 00:00:00
+    [date_updated] => 0000-00-00 00:00:00
+    [expiration_date] => 2024-02-23
+    [status] => archived
+    [description] => 123333
+    [tag] => HM
+    [image_path] => uploads/683082bd5e5e7.jpg
+    [poster_name] => cuteAdmin
+    [poster_role] => admin
+    [department_name] => DOM
+    [poster_user_id] => 2
+)
+
+Raw row data:
+Array
+(
+    [bulletin_id] => 7
+    [user_id] => 2
+    [department_id] => 4
+    [title] => Mababaliw na Me
+    [date_posted] => 0000-00-00 00:00:00
+    [date_updated] => 0000-00-00 00:00:00
+    [expiration_date] => 2025-05-23
+    [status] => archived
+    [description] => Tama na Pls
+    [tag] => PSYCH
+    [image_path] => uploads/683091d4ea267.jpg
+    [poster_name] => cuteAdmin
+    [poster_role] => admin
+    [department_name] => DAS
+    [poster_user_id] => 2
+)
+
+Raw row data:
+Array
+(
+    [bulletin_id] => 9
+    [user_id] => 2
+    [department_id] => 1
+    [title] => ang buhay ay weather weather lng
+    [date_posted] => 0000-00-00 00:00:00
+    [date_updated] => 0000-00-00 00:00:00
+    [expiration_date] => 2024-04-23
+    [status] => archived
+    [description] => HAHAHAHAHATDOG
+    [tag] => CE
+    [image_path] => uploads/68329a833ef73.jpg
+    [poster_name] => cuteAdmin
+    [poster_role] => admin
+    [department_name] => TED
+    [poster_user_id] => 2
+)
+
+Raw row data:
+Array
+(
+    [bulletin_id] => 10
+    [user_id] => 2
+    [department_id] => 2
+    [title] => Mababaliw na Me
+    [date_posted] => 0000-00-00 00:00:00
+    [date_updated] => 0000-00-00 00:00:00
+    [expiration_date] => 2025-05-26
+    [status] => active
+    [description] => 000000
+    [tag] => BA
+    [image_path] => uploads/68329b246f85a.jpg
+    [poster_name] => cuteAdmin
+    [poster_role] => admin
+    [department_name] => DOM
+    [poster_user_id] => 2
+)
+
+Raw row data:
+Array
+(
+    [bulletin_id] => 11
+    [user_id] => 1
+    [department_id] => 3
+    [title] => mama ko
+    [date_posted] => 0000-00-00 00:00:00
+    [date_updated] => 0000-00-00 00:00:00
+    [expiration_date] => 2025-05-26
+    [status] => active
+    [description] => ahahaha
+    [tag] => CS
+    [image_path] => uploads/68329e9e944e5.jpg
+    [poster_name] => Jean Naval
+    [poster_role] => professor
+    [department_name] => DIT
+    [poster_user_id] => 1
+)
+
+Raw row data:
+Array
+(
+    [bulletin_id] => 12
+    [user_id] => 1
+    [department_id] => 1
+    [title] => waw naay nasunog
+    [date_posted] => 0000-00-00 00:00:00
+    [date_updated] => 0000-00-00 00:00:00
+    [expiration_date] => 2025-05-27
+    [status] => active
+    [description] => wawawawa
+    [tag] => BSE
+    [image_path] => uploads/68329f4b39090.jpg
+    [poster_name] => Jean Naval
+    [poster_role] => professor
+    [department_name] => TED
+    [poster_user_id] => 1
+)
+
